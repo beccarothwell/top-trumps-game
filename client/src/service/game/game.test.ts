@@ -1,7 +1,8 @@
 import { initialiseGame } from "./game";
+import { pokemon_cards } from "../../mock_api/mock_pokemon_data";
 describe("Game initialisation", () => {
   it("initialise games with 3 players and 4 rounds", () => {
-    const game = initialiseGame(3, 4);
+    const game = initialiseGame(3, 4, pokemon_cards);
 
     expect(game.totalRounds).toBe(4);
     expect(game.roundWinners.length).toBe(0);
